@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="EnemySpawnInfo" load_steps=2 format=3 uid="uid://5vniqrt8fbw8"]
+
+[ext_resource type="Script" uid="uid://bn2twmgmxmq5" path="res://scripts/EnemySpawnInfo.gd" id="1_fxda0"]
+
+[resource]
+script = ExtResource("1_fxda0")
+dico_of_wave_info = Dictionary[int, int]({
+2: 3
+})
+metadata/_custom_type_script = "uid://bn2twmgmxmq5"

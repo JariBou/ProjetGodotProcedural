@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=3 format=3 uid="uid://c5xva5nwhswqo"]
+
+[ext_resource type="Resource" uid="uid://cuiexhd2tmjws" path="res://resources/ItemData/AK.tres" id="1_2uukm"]
+[ext_resource type="Script" uid="uid://n7l1rwvsgvh" path="res://scripts/enemy_data.gd" id="2_f71oe"]
+
+[resource]
+script = ExtResource("2_f71oe")
+typeOfEnemy = 3
+enemy_max_life_point = 12
+enemy_move_speed_mutiplier = 1.0
+enemy_size_multiplier = 1.0
+gun = ExtResource("1_2uukm")
+metadata/_custom_type_script = "uid://n7l1rwvsgvh"

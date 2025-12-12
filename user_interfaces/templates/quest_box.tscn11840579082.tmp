@@ -1,0 +1,55 @@
+[gd_scene load_steps=3 format=3 uid="uid://c22tygl35dm5y"]
+
+[ext_resource type="Script" uid="uid://buluobxe8ixf5" path="res://user_interfaces/templates/quest_box.gd" id="1_r4qjw"]
+[ext_resource type="PackedScene" uid="uid://cfurkrjcc2dnt" path="res://user_interfaces/organisms/quest_slot.tscn" id="1_titvj"]
+
+[node name="QuestBox" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_r4qjw")
+
+[node name="VBoxContainer" type="VFlowContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+reverse_fill = true
+
+[node name="QuestSlot" parent="VBoxContainer" instance=ExtResource("1_titvj")]
+visible = false
+custom_minimum_size = Vector2(256, 0)
+layout_mode = 2
+
+[node name="QuestSlot2" parent="VBoxContainer" instance=ExtResource("1_titvj")]
+visible = false
+layout_mode = 2
+
+[node name="QuestSlot3" parent="VBoxContainer" instance=ExtResource("1_titvj")]
+visible = false
+layout_mode = 2
+
+[node name="QuestSlot4" parent="VBoxContainer" instance=ExtResource("1_titvj")]
+visible = false
+layout_mode = 2
+
+[node name="QuestSlot5" parent="VBoxContainer" instance=ExtResource("1_titvj")]
+visible = false
+layout_mode = 2
+
+[node name="QuestSlot6" parent="VBoxContainer" instance=ExtResource("1_titvj")]
+visible = false
+layout_mode = 2
+
+[node name="QuestSlot7" parent="VBoxContainer" instance=ExtResource("1_titvj")]
+visible = false
+layout_mode = 2
+
+[node name="QuestSlot8" parent="VBoxContainer" instance=ExtResource("1_titvj")]
+visible = false
+layout_mode = 2

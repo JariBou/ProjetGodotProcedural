@@ -1,0 +1,95 @@
+[gd_resource type="Resource" script_class="RoomsData" load_steps=26 format=3 uid="uid://05e8gpnmxsul"]
+
+[ext_resource type="Script" uid="uid://8j3f0lri6mh" path="res://resources/scripts/room_data.gd" id="1_1irvq"]
+[ext_resource type="PackedScene" uid="uid://m153xplvokfk" path="res://scenes/rooms/Map-Jade/Map level orange 1.tscn" id="2_sy00p"]
+[ext_resource type="PackedScene" uid="uid://348yoh0var5m" path="res://scenes/rooms/Map-Jade/Boss orange 1.tscn" id="2_ulckn"]
+[ext_resource type="PackedScene" uid="uid://cq5b2i4v11bug" path="res://scenes/rooms/Map-Jade/Map level orange 2.tscn" id="3_1irvq"]
+[ext_resource type="PackedScene" uid="uid://cx0ycp80qhd4m" path="res://scenes/rooms/Map-Jade/Boss orange 2.tscn" id="3_54wq3"]
+[ext_resource type="PackedScene" uid="uid://dc8jv4n4x40i3" path="res://scenes/rooms/Map-Jade/Map level orange 3.tscn" id="4_ulckn"]
+[ext_resource type="PackedScene" uid="uid://86b13cdyce8c" path="res://scenes/rooms/Map-Jade/Map level orange 4.tscn" id="5_54wq3"]
+[ext_resource type="PackedScene" uid="uid://cmrwdmg0eo7u5" path="res://scenes/rooms/Map-Jade/Map level orange 5.tscn" id="6_quee4"]
+[ext_resource type="PackedScene" uid="uid://duuuihyyyn7ut" path="res://scenes/rooms/Map-Jade/Map level orange 7.tscn" id="8_eg7ad"]
+[ext_resource type="Script" uid="uid://dw2qmo66yy72j" path="res://resources/scripts/rooms_data.gd" id="10_uu7rh"]
+[ext_resource type="PackedScene" uid="uid://05cmon2ygofr" path="res://scenes/rooms/Map-Pierre/Map checkpoint sorti boss 2 violet.tscn" id="11_nhyow"]
+[ext_resource type="PackedScene" uid="uid://dflso5h2a1khr" path="res://scenes/rooms/Map-Pierre/Map Checkpoint sorti boss 1 violet.tscn" id="12_e10px"]
+[ext_resource type="PackedScene" uid="uid://bnwj22gqo4pk4" path="res://scenes/rooms/Map-Pierre/Map checkpoint sorti boss 3 violet.tscn" id="13_6tsdm"]
+
+[sub_resource type="Resource" id="Resource_quee4"]
+script = ExtResource("1_1irvq")
+prefab = ExtResource("2_ulckn")
+openings = 5
+metadata/_custom_type_script = "uid://8j3f0lri6mh"
+
+[sub_resource type="Resource" id="Resource_tpkr0"]
+script = ExtResource("1_1irvq")
+prefab = ExtResource("3_54wq3")
+openings = 5
+metadata/_custom_type_script = "uid://8j3f0lri6mh"
+
+[sub_resource type="Resource" id="Resource_mt8vl"]
+script = ExtResource("1_1irvq")
+prefab = ExtResource("2_sy00p")
+openings = 6
+metadata/_custom_type_script = "uid://8j3f0lri6mh"
+
+[sub_resource type="Resource" id="Resource_2uwe4"]
+script = ExtResource("1_1irvq")
+prefab = ExtResource("3_1irvq")
+openings = 12
+metadata/_custom_type_script = "uid://8j3f0lri6mh"
+
+[sub_resource type="Resource" id="Resource_umtik"]
+script = ExtResource("1_1irvq")
+prefab = ExtResource("4_ulckn")
+openings = 10
+metadata/_custom_type_script = "uid://8j3f0lri6mh"
+
+[sub_resource type="Resource" id="Resource_uu7rh"]
+script = ExtResource("1_1irvq")
+prefab = ExtResource("5_54wq3")
+openings = 13
+metadata/_custom_type_script = "uid://8j3f0lri6mh"
+
+[sub_resource type="Resource" id="Resource_nhyow"]
+script = ExtResource("1_1irvq")
+prefab = ExtResource("6_quee4")
+openings = 12
+metadata/_custom_type_script = "uid://8j3f0lri6mh"
+
+[sub_resource type="Resource" id="Resource_6tsdm"]
+script = ExtResource("1_1irvq")
+prefab = ExtResource("8_eg7ad")
+openings = 10
+metadata/_custom_type_script = "uid://8j3f0lri6mh"
+
+[sub_resource type="Resource" id="Resource_1irvq"]
+script = ExtResource("1_1irvq")
+prefab = ExtResource("3_1irvq")
+openings = 12
+metadata/_custom_type_script = "uid://8j3f0lri6mh"
+
+[sub_resource type="Resource" id="Resource_rm2p1"]
+script = ExtResource("1_1irvq")
+prefab = ExtResource("11_nhyow")
+openings = 3
+metadata/_custom_type_script = "uid://8j3f0lri6mh"
+
+[sub_resource type="Resource" id="Resource_nw408"]
+script = ExtResource("1_1irvq")
+prefab = ExtResource("12_e10px")
+openings = 5
+metadata/_custom_type_script = "uid://8j3f0lri6mh"
+
+[sub_resource type="Resource" id="Resource_yhp2s"]
+script = ExtResource("1_1irvq")
+prefab = ExtResource("13_6tsdm")
+openings = 10
+metadata/_custom_type_script = "uid://8j3f0lri6mh"
+
+[resource]
+script = ExtResource("10_uu7rh")
+regular_rooms = Array[ExtResource("1_1irvq")]([SubResource("Resource_mt8vl"), SubResource("Resource_2uwe4"), SubResource("Resource_umtik"), SubResource("Resource_uu7rh"), SubResource("Resource_nhyow"), SubResource("Resource_6tsdm")])
+start_rooms = Array[ExtResource("1_1irvq")]([SubResource("Resource_1irvq")])
+boss_rooms = Array[ExtResource("1_1irvq")]([SubResource("Resource_quee4"), SubResource("Resource_tpkr0")])
+teleporter_rooms = Array[ExtResource("1_1irvq")]([SubResource("Resource_rm2p1"), SubResource("Resource_nw408"), SubResource("Resource_yhp2s")])
+metadata/_custom_type_script = "uid://dw2qmo66yy72j"

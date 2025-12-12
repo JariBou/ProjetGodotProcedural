@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://ca8fpuainkxap"
+path="res://.godot/imported/Avant-boss 1.ogg-9bb3a6f486b7598fb906e3f77d7b444a.oggvorbisstr"
+
+[deps]
+
+source_file="res://sounds/Musique/Avant-boss 1.ogg"
+dest_files=["res://.godot/imported/Avant-boss 1.ogg-9bb3a6f486b7598fb906e3f77d7b444a.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://18v80rexo1ur"]
+
+[ext_resource type="Script" uid="uid://c3ywnok6bmnsi" path="res://scripts/quest_manager.gd" id="1_v4nlo"]
+
+[node name="QuestManager" type="Node2D"]
+script = ExtResource("1_v4nlo")

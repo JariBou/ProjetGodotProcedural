@@ -1,0 +1,78 @@
+[gd_scene load_steps=6 format=3 uid="uid://ccgyn05flwmm0"]
+
+[ext_resource type="Script" uid="uid://xkeictfa2moc" path="res://user_interfaces/atoms/scripts/dialog_box.gd" id="1_0uyok"]
+[ext_resource type="PackedScene" uid="uid://bm1n8gv0ouuto" path="res://user_interfaces/molecules/background.tscn" id="1_4oymr"]
+[ext_resource type="PackedScene" uid="uid://4lru1avfbun6" path="res://user_interfaces/molecules/text.tscn" id="2_b03sf"]
+[ext_resource type="LabelSettings" uid="uid://bb8gkcu7x37mc" path="res://user_interfaces/atoms/label_settings/default_label.tres" id="4_1t0my"]
+[ext_resource type="Texture2D" uid="uid://cta1slgt6ekb7" path="res://sprites/tiles/player_tiles/player_tile (16).png" id="4_s54s7"]
+
+[node name="DialogBox" type="Control" node_paths=PackedStringArray("my_text", "my_sprite")]
+clip_contents = true
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_0uyok")
+my_text = NodePath("UiBackground/Text")
+my_sprite = NodePath("TextureRect")
+
+[node name="UiBackground" parent="." instance=ExtResource("1_4oymr")]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+offset_left = -1497.0
+offset_top = -335.0
+offset_right = -96.0
+offset_bottom = -54.00049
+grow_horizontal = 0
+grow_vertical = 0
+pivot_offset = Vector2(700.5, 140.49976)
+size_flags_horizontal = 3
+region_rect = Rect2(240, 48, 48, 48)
+y_axis = 1
+texture_background = 5
+
+[node name="ColorRect" type="ColorRect" parent="UiBackground"]
+clip_contents = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.29411766)
+
+[node name="Text" parent="UiBackground" instance=ExtResource("2_b03sf")]
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+label_settings = ExtResource("4_1t0my")
+style = 2
+
+[node name="TextureRect" type="TextureRect" parent="."]
+clip_contents = true
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = -148.755
+offset_top = -678.0
+offset_right = 937.0
+grow_vertical = 0
+size_flags_horizontal = 2
+mouse_filter = 2
+texture = ExtResource("4_s54s7")
+expand_mode = 3
+stretch_mode = 4

@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=3 format=3 uid="uid://bh686lnb2ilq8"]
+
+[ext_resource type="Script" uid="uid://n7l1rwvsgvh" path="res://scripts/enemy_data.gd" id="1_kivi1"]
+[ext_resource type="Resource" uid="uid://b6tlw1vbt0dlh" path="res://resources/ItemData/default_gun.tres" id="1_mbr3r"]
+
+[resource]
+script = ExtResource("1_kivi1")
+enemy_max_life_point = 3
+enemy_move_speed_mutiplier = 1.0
+enemy_size_multiplier = 1.0
+gun = ExtResource("1_mbr3r")
+metadata/_custom_type_script = "uid://n7l1rwvsgvh"

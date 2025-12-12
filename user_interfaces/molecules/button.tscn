@@ -1,0 +1,59 @@
+[gd_scene load_steps=5 format=3 uid="uid://d21yb36astg2u"]
+
+[ext_resource type="Theme" uid="uid://bvon6nwoh88e3" path="res://user_interfaces/atoms/button.tres" id="1_6faoj"]
+[ext_resource type="Script" uid="uid://bg3r3ccw12vef" path="res://user_interfaces/atoms/scripts/button_tool.gd" id="1_uihu8"]
+[ext_resource type="PackedScene" uid="uid://4lru1avfbun6" path="res://user_interfaces/molecules/text.tscn" id="2_fm46m"]
+[ext_resource type="Texture2D" uid="uid://gmufjfkmkwh0" path="res://user_interfaces/atoms/unhover.png.png" id="2_uihu8"]
+
+[node name="Button" type="Button" node_paths=PackedStringArray("ta")]
+clip_contents = true
+custom_minimum_size = Vector2(16, 16)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_6faoj")
+script = ExtResource("1_uihu8")
+ta = NodePath("Text")
+button_text = "Button"
+
+[node name="Text" parent="." instance=ExtResource("2_fm46m")]
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+text = "Button"
+
+[node name="ButtonBackground" type="TextureRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_uihu8")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+visible = false
+clip_contents = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 0)
+
+[connection signal="button_down" from="." to="." method="_on_button_down"]
+[connection signal="button_up" from="." to="." method="_on_button_up"]
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]

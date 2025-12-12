@@ -1,0 +1,48 @@
+[gd_scene load_steps=7 format=3 uid="uid://d21yb36astg2u"]
+
+[ext_resource type="PackedScene" uid="uid://bm1n8gv0ouuto" path="res://user_interfaces/atoms/background.tscn" id="1_cdt38"]
+[ext_resource type="Script" uid="uid://bg3r3ccw12vef" path="res://user_interfaces/molecules/button.gd" id="1_uihu8"]
+[ext_resource type="PackedScene" uid="uid://4lru1avfbun6" path="res://user_interfaces/atoms/text.tscn" id="2_fm46m"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_fm46m"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_yaqvu"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_6faoj"]
+
+[node name="Button" type="Button"]
+clip_contents = true
+custom_minimum_size = Vector2(16, 16)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/normal = SubResource("StyleBoxEmpty_fm46m")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_yaqvu")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_6faoj")
+script = ExtResource("1_uihu8")
+
+[node name="UiBackground" parent="." instance=ExtResource("1_cdt38")]
+layout_mode = 1
+pivot = 0
+
+[node name="ColorRect" type="ColorRect" parent="UiBackground"]
+clip_contents = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0)
+
+[node name="Text" parent="UiBackground/ColorRect" instance=ExtResource("2_fm46m")]
+layout_mode = 1
+offset_top = -17.0
+offset_bottom = 17.0
+
+[connection signal="button_down" from="." to="." method="_on_button_down"]
+[connection signal="button_up" from="." to="." method="_on_button_up"]
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]

@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="BlueprintPref" load_steps=3 format=3 uid="uid://dfh6whcj7e6ip"]
+
+[ext_resource type="Texture2D" uid="uid://cfvwef8heuurr" path="res://sprites/blueprint_placeholder.png" id="1_mfcjo"]
+[ext_resource type="Script" uid="uid://cyum8dx0gqo6g" path="res://scripts/blueprint_pref.gd" id="2_2bk7b"]
+
+[resource]
+script = ExtResource("2_2bk7b")
+blueprintName = "Feur"
+blueprintTexture = ExtResource("1_mfcjo")
+blueprint_value_needed = 4
+metadata/_custom_type_script = "uid://r3v3kmw8cexj"

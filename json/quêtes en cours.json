@@ -1,0 +1,27 @@
+{
+	"origin": [
+		"#Encouragement# #Reste# int ennemi #Si ennemis#",
+        "#Encouragement# #Reste# int objet #Si objet#"
+	],
+	"Encouragement": [
+		"Courage !",
+		"Presque !",
+		"Tu peux le faire !",
+        "Nous croyons en toi !"
+	],
+	"Reste": [
+		"Il te reste",
+        "Il manque"
+	],
+	"Si ennemis": [
+		"à tuer.",
+		"à éliminer.",
+		"à punir.",
+        "à faire disparaitre."
+	],
+	"Si objet": [
+		"à trouver.",
+		"à découvrir.",
+        "à chercher."
+	]
+}

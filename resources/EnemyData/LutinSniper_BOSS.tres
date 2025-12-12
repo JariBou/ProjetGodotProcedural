@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=4 format=3 uid="uid://bbf8p2y4a0q4b"]
+
+[ext_resource type="Resource" uid="uid://bhcwd37eieaeb" path="res://resources/ItemData/Blueprint/default_blueprint.tres" id="1_ctplo"]
+[ext_resource type="Resource" uid="uid://7k0xtwb3ud5x" path="res://resources/ItemData/sniper2.tres" id="1_esqou"]
+[ext_resource type="Script" uid="uid://n7l1rwvsgvh" path="res://scripts/enemy_data.gd" id="2_ctplo"]
+
+[resource]
+script = ExtResource("2_ctplo")
+typeOfEnemy = 3
+enemy_max_life_point = 18
+enemy_move_speed_mutiplier = 1.0
+enemy_size_multiplier = 1.0
+gun = ExtResource("1_esqou")
+is_boss = true
+blueprint_pref = ExtResource("1_ctplo")
+metadata/_custom_type_script = "uid://n7l1rwvsgvh"

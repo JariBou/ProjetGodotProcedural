@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="RoomData" load_steps=2 format=3 uid="uid://23qa5i00mw82"]
+
+[ext_resource type="Script" uid="uid://8j3f0lri6mh" path="res://resources/scripts/room_data.gd" id="1_ctc6b"]
+
+[resource]
+script = ExtResource("1_ctc6b")
+metadata/_custom_type_script = "uid://8j3f0lri6mh"

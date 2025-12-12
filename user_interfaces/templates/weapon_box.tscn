@@ -1,0 +1,74 @@
+[gd_scene load_steps=6 format=3 uid="uid://by00udcmk1ia7"]
+
+[ext_resource type="Texture2D" uid="uid://dy76a1bw6pe0v" path="res://sprites/tiles/weapons_tiles/weapon_tile (1).png" id="1_aceqj"]
+[ext_resource type="Script" uid="uid://b38anxd1v3duy" path="res://user_interfaces/atoms/scripts/weapon_box.gd" id="1_qwu31"]
+[ext_resource type="PackedScene" uid="uid://4lru1avfbun6" path="res://user_interfaces/molecules/text.tscn" id="2_mnd4p"]
+[ext_resource type="PackedScene" uid="uid://bm1n8gv0ouuto" path="res://user_interfaces/molecules/background.tscn" id="2_um1mf"]
+[ext_resource type="LabelSettings" uid="uid://bb8gkcu7x37mc" path="res://user_interfaces/atoms/label_settings/default_label.tres" id="5_brkkg"]
+
+[node name="WeaponBox" type="Control" node_paths=PackedStringArray("weapon_texture", "ammo_text")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_qwu31")
+weapon_texture = NodePath("HBoxContainer/AspectRatioContainer/WeaponBackground/WeaponTexture")
+ammo_text = NodePath("HBoxContainer/AspectRatioContainer2/TextBackground/Text")
+
+[node name="HBoxContainer" type="HFlowContainer" parent="."]
+clip_contents = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 2
+reverse_fill = true
+
+[node name="AspectRatioContainer" type="AspectRatioContainer" parent="HBoxContainer"]
+layout_mode = 2
+
+[node name="WeaponBackground" parent="HBoxContainer/AspectRatioContainer" instance=ExtResource("2_um1mf")]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+size_flags_horizontal = 10
+region_rect = Rect2(0, 0, 48, 48)
+texture_background = 0
+
+[node name="WeaponTexture" type="TextureRect" parent="HBoxContainer/AspectRatioContainer/WeaponBackground"]
+clip_contents = true
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_aceqj")
+flip_h = true
+
+[node name="AspectRatioContainer2" type="AspectRatioContainer" parent="HBoxContainer"]
+layout_mode = 2
+alignment_vertical = 2
+
+[node name="TextBackground" parent="HBoxContainer/AspectRatioContainer2" instance=ExtResource("2_um1mf")]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+size_flags_horizontal = 10
+region_rect = Rect2(0, 0, 48, 48)
+texture_background = 0
+
+[node name="Text" parent="HBoxContainer/AspectRatioContainer2/TextBackground" instance=ExtResource("2_mnd4p")]
+clip_contents = true
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 1
+offset_left = -64.0
+offset_top = -64.0
+offset_right = 64.0
+offset_bottom = 64.0
+text = "0 / 0"
+label_settings = ExtResource("5_brkkg")
+style = 2

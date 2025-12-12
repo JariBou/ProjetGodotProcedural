@@ -1,0 +1,151 @@
+[gd_scene load_steps=14 format=3 uid="uid://c442afnxtb8lf"]
+
+[ext_resource type="Script" uid="uid://clc6vqjolmxnp" path="res://scripts/interactible.gd" id="1_4iy2r"]
+[ext_resource type="Script" uid="uid://b1aj75tskvpxb" path="res://scripts/chest_interactible.gd" id="1_4nh7k"]
+[ext_resource type="Texture2D" uid="uid://ct7ii8lkqeoj0" path="res://sprites/tiles/environment_tiles/environment_tile (109).png" id="1_g5bjx"]
+[ext_resource type="Texture2D" uid="uid://b4ae3ayoyxtdr" path="res://sprites/tiles/environment_tiles/environment_tile (108).png" id="1_l53o7"]
+[ext_resource type="Resource" uid="uid://b6tlw1vbt0dlh" path="res://resources/ItemData/default_gun.tres" id="2_4nh7k"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4iy2r"]
+atlas = ExtResource("1_g5bjx")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4nh7k"]
+atlas = ExtResource("1_l53o7")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_g51og"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4iy2r")
+}],
+"loop": true,
+"name": &"Open",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4nh7k")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_4nh7k"]
+radius = 17.0
+
+[sub_resource type="Animation" id="Animation_sel6s"]
+resource_name = "Giggle"
+length = 1.3
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimatedSprite2D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.3, 0.6333333, 0.73333335, 0.9),
+"transitions": PackedFloat32Array(2.0000005, 2.6390188, 2.0000005, 0.42688775, 2.1435473),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, -20), Vector2(0, 0), Vector2(0, 2.82), Vector2(0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("AnimatedSprite2D:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.13333334, 0.3, 0.46666667, 0.6333333, 0.73333335, 0.9),
+"transitions": PackedFloat32Array(2.0705302, 2.2191393, 3.031436, 2.4622886, 2.0705302, 0.42688775, 2.143547),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1, 1.5), Vector2(1, 1), Vector2(1, 1.5), Vector2(1, 1), Vector2(1, 0.645), Vector2(1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_mp460"]
+resource_name = "Idle"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimatedSprite2D:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.76666665),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 0.0]
+}
+
+[sub_resource type="Animation" id="Animation_ru0tj"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimatedSprite2D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("AnimatedSprite2D:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("AnimatedSprite2D:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_sel6s"]
+_data = {
+&"Giggle": SubResource("Animation_sel6s"),
+&"Idle": SubResource("Animation_mp460"),
+&"RESET": SubResource("Animation_ru0tj")
+}
+
+[node name="Chest_Interactable" type="Node2D"]
+script = ExtResource("1_4nh7k")
+item_pref = ExtResource("2_4nh7k")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_g51og")
+autoplay = "default"
+
+[node name="Area2D" type="Area2D" parent="."]
+disable_mode = 1
+collision_layer = 32
+collision_mask = 0
+script = ExtResource("1_4iy2r")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(0, 1)
+shape = SubResource("CircleShape2D_4nh7k")
+
+[node name="GedagediGedagedaOhI\'veBeenWaitingALongTimeAgoReadyToComeFromReadyTOGOReadyToComeFromCotonEyeJoe" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_sel6s")
+}
+autoplay = "Idle"
+speed_scale = 1.5

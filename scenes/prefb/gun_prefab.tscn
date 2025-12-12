@@ -1,0 +1,12 @@
+[gd_scene load_steps=2 format=3 uid="uid://35q233hf51lx"]
+
+[ext_resource type="Texture2D" uid="uid://c5xvtixqco6yk" path="res://sprites/tiles/weapons_tiles/weapon_tile (6).png" id="2_8m8ph"]
+
+[node name="GunSprite" type="Sprite2D"]
+z_index = 3
+position = Vector2(4.88, 5.73)
+scale = Vector2(0.68562996, 0.69377726)
+texture = ExtResource("2_8m8ph")
+
+[node name="GunPoint" type="Node2D" parent="."]
+position = Vector2(7.2925634, -1.4413862)

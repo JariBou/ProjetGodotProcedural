@@ -1,0 +1,46 @@
+[gd_scene load_steps=4 format=3 uid="uid://ccgyn05flwmm0"]
+
+[ext_resource type="Script" uid="uid://xkeictfa2moc" path="res://user_interfaces/molecules/dialog_box.gd" id="1_0uyok"]
+[ext_resource type="PackedScene" uid="uid://bm1n8gv0ouuto" path="res://user_interfaces/atoms/background.tscn" id="1_4oymr"]
+[ext_resource type="PackedScene" uid="uid://4lru1avfbun6" path="res://user_interfaces/atoms/text.tscn" id="2_b03sf"]
+
+[node name="DialogBox" type="Control" node_paths=PackedStringArray("my_text")]
+clip_contents = true
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_0uyok")
+my_text = NodePath("UiBackground/Text")
+dialog_width_pourcent = 0.7
+
+[node name="UiBackground" parent="." instance=ExtResource("1_4oymr")]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 1
+region_rect = Rect2(144, 0, 48, 48)
+texture_background = 3
+
+[node name="ColorRect" type="ColorRect" parent="UiBackground"]
+clip_contents = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0)
+
+[node name="Text" parent="UiBackground" instance=ExtResource("2_b03sf")]
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0

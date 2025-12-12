@@ -1,0 +1,55 @@
+[gd_scene load_steps=4 format=3 uid="uid://l3oyttldbphc"]
+
+[ext_resource type="Script" uid="uid://cpqitiqmx6q7y" path="res://user_interfaces/atoms/scripts/coin_slot.gd" id="1_i73ck"]
+[ext_resource type="Texture2D" uid="uid://b3jgq6suxlla8" path="res://user_interfaces/atoms/Coin.png" id="2_r8jqp"]
+[ext_resource type="PackedScene" uid="uid://4lru1avfbun6" path="res://user_interfaces/molecules/text.tscn" id="3_bu761"]
+
+[node name="CounterSlot" type="Control" node_paths=PackedStringArray("my_label")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+script = ExtResource("1_i73ck")
+my_label = NodePath("HBoxContainer/AspectRatioContainer/Text")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+clip_contents = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="HBoxContainer"]
+clip_contents = true
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+size_flags_horizontal = 0
+texture = ExtResource("2_r8jqp")
+expand_mode = 3
+stretch_mode = 5
+
+[node name="AspectRatioContainer" type="AspectRatioContainer" parent="HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+alignment_horizontal = 0
+
+[node name="Text" parent="HBoxContainer/AspectRatioContainer" instance=ExtResource("3_bu761")]
+clip_contents = true
+custom_minimum_size = Vector2(256, 128)
+layout_direction = 2
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+text = "COIN"
+label_settings = null
+title_label = null
+subtitle_label = null
+default_label = null
+button_label = null
+style = 0

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bnkf8c44k4qy"
+path="res://.godot/imported/biome violet 3.ogg-fec8800a70718ac4328fd6d66154d743.oggvorbisstr"
+
+[deps]
+
+source_file="res://sounds/Musique/biome violet 3.ogg"
+dest_files=["res://.godot/imported/biome violet 3.ogg-fec8800a70718ac4328fd6d66154d743.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

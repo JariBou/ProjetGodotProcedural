@@ -1,0 +1,77 @@
+[gd_scene load_steps=4 format=3 uid="uid://c22tygl35dm5y"]
+
+[ext_resource type="Script" uid="uid://buluobxe8ixf5" path="res://user_interfaces/templates/quest_box.gd" id="1_r4qjw"]
+[ext_resource type="PackedScene" uid="uid://cfurkrjcc2dnt" path="res://user_interfaces/organisms/quest_slot.tscn" id="1_titvj"]
+[ext_resource type="LabelSettings" uid="uid://bb8gkcu7x37mc" path="res://user_interfaces/atoms/label_settings/default_label.tres" id="3_xvvde"]
+
+[node name="QuestBox" type="Control" node_paths=PackedStringArray("v_flow")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_r4qjw")
+v_flow = NodePath("VBoxContainer")
+
+[node name="VBoxContainer" type="VFlowContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+reverse_fill = true
+
+[node name="QuestSlot" parent="VBoxContainer" instance=ExtResource("1_titvj")]
+custom_minimum_size = Vector2(512, 0)
+layout_mode = 2
+
+[node name="QuestText" parent="VBoxContainer/QuestSlot/HBoxContainer" index="1"]
+label_settings = ExtResource("3_xvvde")
+
+[node name="GoalText" parent="VBoxContainer/QuestSlot/HBoxContainer" index="3"]
+label_settings = ExtResource("3_xvvde")
+autowrap_trim_flags = 0
+justification_flags = 0
+
+[node name="QuestSlot2" parent="VBoxContainer" instance=ExtResource("1_titvj")]
+custom_minimum_size = Vector2(512, 0)
+layout_mode = 2
+
+[node name="QuestText" parent="VBoxContainer/QuestSlot2/HBoxContainer" index="1"]
+label_settings = ExtResource("3_xvvde")
+
+[node name="GoalText" parent="VBoxContainer/QuestSlot2/HBoxContainer" index="3"]
+label_settings = ExtResource("3_xvvde")
+autowrap_trim_flags = 0
+justification_flags = 0
+
+[node name="QuestSlot3" parent="VBoxContainer" instance=ExtResource("1_titvj")]
+custom_minimum_size = Vector2(512, 0)
+layout_mode = 2
+
+[node name="QuestText" parent="VBoxContainer/QuestSlot3/HBoxContainer" index="1"]
+label_settings = ExtResource("3_xvvde")
+
+[node name="GoalText" parent="VBoxContainer/QuestSlot3/HBoxContainer" index="3"]
+label_settings = ExtResource("3_xvvde")
+autowrap_trim_flags = 0
+justification_flags = 0
+
+[node name="QuestSlot4" parent="VBoxContainer" instance=ExtResource("1_titvj")]
+custom_minimum_size = Vector2(512, 0)
+layout_mode = 2
+
+[node name="QuestText" parent="VBoxContainer/QuestSlot4/HBoxContainer" index="1"]
+label_settings = ExtResource("3_xvvde")
+
+[node name="GoalText" parent="VBoxContainer/QuestSlot4/HBoxContainer" index="3"]
+label_settings = ExtResource("3_xvvde")
+autowrap_trim_flags = 0
+justification_flags = 0
+
+[editable path="VBoxContainer/QuestSlot"]
+[editable path="VBoxContainer/QuestSlot2"]
+[editable path="VBoxContainer/QuestSlot3"]
+[editable path="VBoxContainer/QuestSlot4"]

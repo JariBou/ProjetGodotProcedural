@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://8fhchaqhi5k4"
+path="res://.godot/imported/biome orange 1.ogg-9d4476b4905bb0605e24c16c010878be.oggvorbisstr"
+
+[deps]
+
+source_file="res://sounds/Musique/biome orange 1.ogg"
+dest_files=["res://.godot/imported/biome orange 1.ogg-9d4476b4905bb0605e24c16c010878be.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

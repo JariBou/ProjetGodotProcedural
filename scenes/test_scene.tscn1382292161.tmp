@@ -1,0 +1,60 @@
+[gd_scene load_steps=16 format=3 uid="uid://2i7imvprbpwm"]
+
+[ext_resource type="Script" uid="uid://ddavl1suwc7wb" path="res://scripts/Levels/level_generator.gd" id="5_wtsjf"]
+[ext_resource type="Script" uid="uid://4eq20em80d1w" path="res://scripts/camera_follow.gd" id="6_ntc4i"]
+[ext_resource type="Script" uid="uid://8j3f0lri6mh" path="res://resources/scripts/room_data.gd" id="6_rnaij"]
+[ext_resource type="PackedScene" uid="uid://bujyi2b5sjxbp" path="res://scenes/rooms/Map-Pierre/Salle1Pi.tscn" id="7_6qxox"]
+[ext_resource type="Script" uid="uid://dw2qmo66yy72j" path="res://resources/scripts/rooms_data.gd" id="7_h3xc6"]
+[ext_resource type="PackedScene" uid="uid://bib07te5reau7" path="res://scenes/player.tscn" id="7_u0xbq"]
+[ext_resource type="PackedScene" uid="uid://b10jqy0q533ux" path="res://scenes/rooms/Map-Pierre/Salle2Pi.tscn" id="8_gthg3"]
+[ext_resource type="PackedScene" uid="uid://b20085rng87fk" path="res://scenes/hud.tscn" id="8_pln1h"]
+[ext_resource type="PackedScene" uid="uid://bueh8pvg2gbxb" path="res://scenes/rooms/Map-Pierre/Salle3Pi.tscn" id="9_ntc4i"]
+[ext_resource type="PackedScene" uid="uid://bkwkae6hdmdcv" path="res://scenes/rooms/Map-Pierre/HubTestPi.tscn" id="11_u0xbq"]
+
+[sub_resource type="Resource" id="Resource_s36qc"]
+script = ExtResource("6_rnaij")
+prefab = ExtResource("7_6qxox")
+openings = 15
+metadata/_custom_type_script = "uid://8j3f0lri6mh"
+
+[sub_resource type="Resource" id="Resource_h3xc6"]
+script = ExtResource("6_rnaij")
+prefab = ExtResource("8_gthg3")
+openings = 15
+metadata/_custom_type_script = "uid://8j3f0lri6mh"
+
+[sub_resource type="Resource" id="Resource_pln1h"]
+script = ExtResource("6_rnaij")
+prefab = ExtResource("9_ntc4i")
+openings = 15
+metadata/_custom_type_script = "uid://8j3f0lri6mh"
+
+[sub_resource type="Resource" id="Resource_wtsjf"]
+script = ExtResource("6_rnaij")
+prefab = ExtResource("11_u0xbq")
+openings = 1
+metadata/_custom_type_script = "uid://8j3f0lri6mh"
+
+[sub_resource type="Resource" id="Resource_6qxox"]
+script = ExtResource("7_h3xc6")
+regular_rooms = Array[ExtResource("6_rnaij")]([SubResource("Resource_s36qc"), SubResource("Resource_h3xc6"), SubResource("Resource_pln1h")])
+start_rooms = Array[ExtResource("6_rnaij")]([SubResource("Resource_wtsjf")])
+metadata/_custom_type_script = "uid://dw2qmo66yy72j"
+
+[node name="MainScene" type="Node2D"]
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(175, -145)
+zoom = Vector2(0.055, 0.055)
+script = ExtResource("6_ntc4i")
+
+[node name="Player" parent="." instance=ExtResource("7_u0xbq")]
+position = Vector2(47, -63)
+
+[node name="hud" parent="." instance=ExtResource("8_pln1h")]
+
+[node name="LevelGenerator" type="Node" parent="."]
+script = ExtResource("5_wtsjf")
+rooms_data = SubResource("Resource_6qxox")
+grid_size = 1500
+metadata/_custom_type_script = "uid://ddavl1suwc7wb"

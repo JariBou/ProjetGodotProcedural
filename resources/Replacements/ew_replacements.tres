@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ReplacementWallData" load_steps=2 format=3 uid="uid://cjx57chgxweob"]
+
+[ext_resource type="Script" uid="uid://ck6hhoiqfs3o0" path="res://resources/scripts/replacement_wall_data.gd" id="1_mqi07"]
+
+[resource]
+script = ExtResource("1_mqi07")
+replacementDic = Dictionary[Vector2i, int]({
+Vector2i(15, 6): 1,
+Vector2i(15, 10): 2,
+Vector2i(17, 6): 1,
+Vector2i(17, 10): 2
+})
+metadata/_custom_type_script = "uid://ck6hhoiqfs3o0"

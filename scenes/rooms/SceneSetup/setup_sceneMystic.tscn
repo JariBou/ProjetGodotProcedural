@@ -1,0 +1,29 @@
+[gd_scene load_steps=7 format=3 uid="uid://c1ulhphdi7lqp"]
+
+[ext_resource type="Script" uid="uid://4eq20em80d1w" path="res://scripts/camera_follow.gd" id="1_o2ed1"]
+[ext_resource type="PackedScene" uid="uid://bib07te5reau7" path="res://scenes/player.tscn" id="2_ahd37"]
+[ext_resource type="Script" uid="uid://ddavl1suwc7wb" path="res://scripts/Levels/level_generator.gd" id="6_wftlc"]
+[ext_resource type="Resource" uid="uid://rjj62g7nbkqd" path="res://resources/RoomData/Mysthic.tres" id="7_g78qg"]
+[ext_resource type="Script" uid="uid://dw2qmo66yy72j" path="res://resources/scripts/rooms_data.gd" id="8_w1juf"]
+[ext_resource type="Resource" uid="uid://coebyqi5efatm" path="res://resources/RoomData/Forest.tres" id="9_d3pie"]
+
+[node name="MainScene" type="Node2D"]
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(175, -145)
+zoom = Vector2(3.5, 3.5)
+script = ExtResource("1_o2ed1")
+
+[node name="Player" parent="." instance=ExtResource("2_ahd37")]
+position = Vector2(47, -63)
+
+[node name="LevelGenerator" type="Node" parent="."]
+script = ExtResource("6_wftlc")
+rooms_data = ExtResource("7_g78qg")
+grid_size = 2000
+biome_room_datas = Dictionary[int, ExtResource("8_w1juf")]({
+1: ExtResource("9_d3pie"),
+2: ExtResource("7_g78qg"),
+3: ExtResource("7_g78qg")
+})
+metadata/_custom_type_script = "uid://ddavl1suwc7wb"

@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://deq6owbp8ic2g"]
+
+[ext_resource type="Script" uid="uid://cps3fwdnihbb" path="res://user_interfaces/pages/main_hud.gd" id="1_chqyx"]
+[ext_resource type="PackedScene" uid="uid://ccgyn05flwmm0" path="res://user_interfaces/molecules/dialog_box.tscn" id="2_chqyx"]
+
+[node name="MainHud" type="CanvasLayer"]
+follow_viewport_enabled = true
+script = ExtResource("1_chqyx")
+
+[node name="DialogBox" parent="." instance=ExtResource("2_chqyx")]
+anchors_preset = -1
+anchor_top = 1.0
+anchor_right = 0.0
+offset_top = -452.0
+offset_right = 470.0
+grow_horizontal = 0
+grow_vertical = 1

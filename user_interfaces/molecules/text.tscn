@@ -1,0 +1,33 @@
+[gd_scene load_steps=6 format=3 uid="uid://4lru1avfbun6"]
+
+[ext_resource type="LabelSettings" uid="uid://j208coorm33" path="res://user_interfaces/atoms/label_settings/button.tres" id="1_01ccj"]
+[ext_resource type="Script" uid="uid://bxhbh7gw6eww1" path="res://user_interfaces/atoms/scripts/text_tool.gd" id="1_y17yp"]
+[ext_resource type="LabelSettings" uid="uid://bhwng7blf12vg" path="res://user_interfaces/atoms/label_settings/title_label.tres" id="3_w560y"]
+[ext_resource type="LabelSettings" uid="uid://br7lncablsx6x" path="res://user_interfaces/atoms/label_settings/subtitle.tres" id="4_5vtjr"]
+[ext_resource type="LabelSettings" uid="uid://bb8gkcu7x37mc" path="res://user_interfaces/atoms/label_settings/default_label.tres" id="5_b8pgi"]
+
+[node name="Text" type="Label"]
+custom_minimum_size = Vector2(16, 16)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -116.5
+offset_top = -11.5
+offset_right = 116.5
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "Text"
+label_settings = ExtResource("1_01ccj")
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+max_lines_visible = 1
+script = ExtResource("1_y17yp")
+title_label = ExtResource("3_w560y")
+subtitle_label = ExtResource("4_5vtjr")
+default_label = ExtResource("5_b8pgi")
+button_label = ExtResource("1_01ccj")
+style = 3

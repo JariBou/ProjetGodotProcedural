@@ -1,0 +1,108 @@
+[gd_resource type="Resource" script_class="RoomsData" load_steps=29 format=3 uid="uid://coebyqi5efatm"]
+
+[ext_resource type="Script" uid="uid://8j3f0lri6mh" path="res://resources/scripts/room_data.gd" id="1_5tanl"]
+[ext_resource type="Script" uid="uid://dw2qmo66yy72j" path="res://resources/scripts/rooms_data.gd" id="2_6h7do"]
+[ext_resource type="PackedScene" uid="uid://6yfrucl2sihm" path="res://scenes/rooms/Map-Timo/Room-VerteTimo2.tscn" id="2_lur6b"]
+[ext_resource type="PackedScene" uid="uid://cqqwuuda5rnob" path="res://scenes/rooms/Map-Jade/boss vert 1.tscn" id="2_w7xlj"]
+[ext_resource type="PackedScene" uid="uid://cxttsqar1ugvc" path="res://scenes/rooms/Map-Timo/Room-VerteTimo1.tscn" id="3_6h7do"]
+[ext_resource type="PackedScene" uid="uid://d2rvpi8yxr2d" path="res://scenes/rooms/Map-Jade/boss vert 2.tscn" id="3_uuwr4"]
+[ext_resource type="PackedScene" uid="uid://b10jqy0q533ux" path="res://scenes/rooms/Map-Pierre/Salle2Pi.tscn" id="4_j43go"]
+[ext_resource type="PackedScene" uid="uid://bueh8pvg2gbxb" path="res://scenes/rooms/Map-Pierre/Salle3Pi.tscn" id="5_w7xlj"]
+[ext_resource type="PackedScene" uid="uid://cb3mgersh4lcu" path="res://scenes/rooms/Map-Pierre/Salle4Pi.tscn" id="6_d10ym"]
+[ext_resource type="PackedScene" uid="uid://bwxrr51qj7wpa" path="res://scenes/rooms/Map-Pierre/Salle5Pi.tscn" id="7_4b8v5"]
+[ext_resource type="PackedScene" uid="uid://330q4in0bbol" path="res://scenes/rooms/Map-Pierre/Salle6Pi.tscn" id="8_cjek8"]
+[ext_resource type="PackedScene" uid="uid://bk8prep2hjjvf" path="res://scenes/rooms/Map-Jade/Map Checkpoint sorti boss 1 vert.tscn" id="11_cjek8"]
+[ext_resource type="PackedScene" uid="uid://gufxnjixxnoc" path="res://scenes/rooms/Map-Jade/Map checkpoint sorti boss 2 verte.tscn" id="12_uuwr4"]
+[ext_resource type="PackedScene" uid="uid://cxjd0m0b5mxqy" path="res://scenes/rooms/Map-Jade/Map checkpoint sorti boss 3 verte.tscn" id="13_b2m8y"]
+
+[sub_resource type="Resource" id="Resource_d10ym"]
+script = ExtResource("1_5tanl")
+prefab = ExtResource("2_w7xlj")
+openings = 14
+metadata/_custom_type_script = "uid://8j3f0lri6mh"
+
+[sub_resource type="Resource" id="Resource_4b8v5"]
+script = ExtResource("1_5tanl")
+prefab = ExtResource("3_uuwr4")
+openings = 5
+metadata/_custom_type_script = "uid://8j3f0lri6mh"
+
+[sub_resource type="Resource" id="Resource_jhu37"]
+script = ExtResource("1_5tanl")
+prefab = ExtResource("2_lur6b")
+openings = 5
+metadata/_custom_type_script = "uid://8j3f0lri6mh"
+
+[sub_resource type="Resource" id="Resource_ncre2"]
+script = ExtResource("1_5tanl")
+prefab = ExtResource("3_6h7do")
+openings = 5
+metadata/_custom_type_script = "uid://8j3f0lri6mh"
+
+[sub_resource type="Resource" id="Resource_uuwr4"]
+script = ExtResource("1_5tanl")
+prefab = ExtResource("4_j43go")
+openings = 15
+metadata/_custom_type_script = "uid://8j3f0lri6mh"
+
+[sub_resource type="Resource" id="Resource_b2m8y"]
+script = ExtResource("1_5tanl")
+prefab = ExtResource("5_w7xlj")
+openings = 15
+metadata/_custom_type_script = "uid://8j3f0lri6mh"
+
+[sub_resource type="Resource" id="Resource_4trth"]
+script = ExtResource("1_5tanl")
+prefab = ExtResource("6_d10ym")
+openings = 15
+metadata/_custom_type_script = "uid://8j3f0lri6mh"
+
+[sub_resource type="Resource" id="Resource_nasue"]
+script = ExtResource("1_5tanl")
+prefab = ExtResource("7_4b8v5")
+openings = 15
+metadata/_custom_type_script = "uid://8j3f0lri6mh"
+
+[sub_resource type="Resource" id="Resource_kwq1u"]
+script = ExtResource("1_5tanl")
+prefab = ExtResource("8_cjek8")
+openings = 15
+metadata/_custom_type_script = "uid://8j3f0lri6mh"
+
+[sub_resource type="Resource" id="Resource_lur6b"]
+script = ExtResource("1_5tanl")
+prefab = ExtResource("3_6h7do")
+openings = 5
+metadata/_custom_type_script = "uid://8j3f0lri6mh"
+
+[sub_resource type="Resource" id="Resource_w7xlj"]
+script = ExtResource("1_5tanl")
+prefab = ExtResource("5_w7xlj")
+openings = 15
+metadata/_custom_type_script = "uid://8j3f0lri6mh"
+
+[sub_resource type="Resource" id="Resource_v3tfs"]
+script = ExtResource("1_5tanl")
+prefab = ExtResource("11_cjek8")
+openings = 5
+metadata/_custom_type_script = "uid://8j3f0lri6mh"
+
+[sub_resource type="Resource" id="Resource_mbgcv"]
+script = ExtResource("1_5tanl")
+prefab = ExtResource("12_uuwr4")
+openings = 9
+metadata/_custom_type_script = "uid://8j3f0lri6mh"
+
+[sub_resource type="Resource" id="Resource_jjmuq"]
+script = ExtResource("1_5tanl")
+prefab = ExtResource("13_b2m8y")
+openings = 10
+metadata/_custom_type_script = "uid://8j3f0lri6mh"
+
+[resource]
+script = ExtResource("2_6h7do")
+regular_rooms = Array[ExtResource("1_5tanl")]([SubResource("Resource_jhu37"), SubResource("Resource_ncre2"), SubResource("Resource_uuwr4"), SubResource("Resource_b2m8y"), SubResource("Resource_4trth"), SubResource("Resource_nasue"), SubResource("Resource_kwq1u")])
+start_rooms = Array[ExtResource("1_5tanl")]([SubResource("Resource_lur6b"), SubResource("Resource_w7xlj")])
+boss_rooms = Array[ExtResource("1_5tanl")]([SubResource("Resource_d10ym"), SubResource("Resource_4b8v5")])
+teleporter_rooms = Array[ExtResource("1_5tanl")]([SubResource("Resource_v3tfs"), SubResource("Resource_mbgcv"), SubResource("Resource_jjmuq")])
+metadata/_custom_type_script = "uid://dw2qmo66yy72j"

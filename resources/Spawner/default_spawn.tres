@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="SpawnData" load_steps=4 format=3 uid="uid://bghg4pmgknqxg"]
+
+[ext_resource type="Script" uid="uid://r3mt5mmcua4n" path="res://scripts/spawn_data.gd" id="1_flhf0"]
+[ext_resource type="Script" uid="uid://bn2twmgmxmq5" path="res://scripts/EnemySpawnInfo.gd" id="2_3dmjy"]
+[ext_resource type="Resource" uid="uid://5vniqrt8fbw8" path="res://resources/Spawner/EneSpawnInfos/test_ene_spawnsdata.tres" id="3_0wywt"]
+
+[resource]
+script = ExtResource("1_flhf0")
+delay_per_wave = 5.0
+waves_of_enemies = Array[ExtResource("2_3dmjy")]([ExtResource("3_0wywt")])
+metadata/_custom_type_script = "uid://r3mt5mmcua4n"

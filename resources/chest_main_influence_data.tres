@@ -1,0 +1,49 @@
+[gd_resource type="Resource" script_class="ChestInfluenceData" load_steps=22 format=3 uid="uid://cel87jhvh5fg3"]
+
+[ext_resource type="Script" uid="uid://cyum8dx0gqo6g" path="res://scripts/blueprint_pref.gd" id="1_y73u1"]
+[ext_resource type="Script" uid="uid://r3v3kmw8cexj" path="res://scripts/item_pref.gd" id="2_hxxk5"]
+[ext_resource type="Resource" uid="uid://bhcwd37eieaeb" path="res://resources/ItemData/Blueprint/default_blueprint.tres" id="2_v6cuv"]
+[ext_resource type="Resource" uid="uid://cuiexhd2tmjws" path="res://resources/ItemData/AK.tres" id="3_hxxk5"]
+[ext_resource type="Script" uid="uid://dh536yib0ic73" path="res://scripts/chest_influence_data.gd" id="3_mqh61"]
+[ext_resource type="Resource" uid="uid://dfh6whcj7e6ip" path="res://resources/ItemData/Blueprint/feur_blueprint.tres" id="3_ukxrq"]
+[ext_resource type="Resource" uid="uid://b05mkf4ecekid" path="res://resources/ItemData/AK2.tres" id="5_ukxrq"]
+[ext_resource type="Resource" uid="uid://c2inxehndlhx3" path="res://resources/ItemData/sniper.tres" id="7_m0aj3"]
+[ext_resource type="Resource" uid="uid://7k0xtwb3ud5x" path="res://resources/ItemData/sniper2.tres" id="8_t37xw"]
+[ext_resource type="Resource" uid="uid://cbm1mny6r4ek3" path="res://resources/ItemData/uzi.tres" id="9_w8mod"]
+[ext_resource type="Resource" uid="uid://bjq43eqsdxdyh" path="res://resources/ItemData/uzi2.tres" id="10_ifbby"]
+[ext_resource type="Resource" uid="uid://wjxn1lqe3axf" path="res://resources/ItemData/shotGun.tres" id="11_chypu"]
+[ext_resource type="Resource" uid="uid://rwpv2hqxxg4c" path="res://resources/ItemData/shotGun2.tres" id="12_gdvrc"]
+[ext_resource type="Resource" uid="uid://cnnfthdmxyc2i" path="res://resources/ItemData/cutShotGun.tres" id="13_gjlay"]
+[ext_resource type="Resource" uid="uid://d0avqqk8eofkd" path="res://resources/ItemData/cutShotGun2.tres" id="14_inlom"]
+[ext_resource type="Resource" uid="uid://br0ci6mbl4bw6" path="res://resources/ItemData/basicGun.tres" id="15_h2f7t"]
+[ext_resource type="Resource" uid="uid://ymvfsk5vl7qt" path="res://resources/ItemData/basicGun2.tres" id="16_f11pr"]
+[ext_resource type="Resource" uid="uid://d3mobucc0qi6l" path="res://resources/ItemData/mediumGun.tres" id="17_duswf"]
+[ext_resource type="Resource" uid="uid://clnp27vt7j4x1" path="res://resources/ItemData/mediumGun2.tres" id="18_f0fp7"]
+[ext_resource type="Resource" uid="uid://860ds3uerdgh" path="res://resources/ItemData/mitraillette.tres" id="19_i620j"]
+[ext_resource type="Resource" uid="uid://b4k0mb53c5g0n" path="res://resources/ItemData/mitraillette2.tres" id="20_ksbkx"]
+
+[resource]
+script = ExtResource("3_mqh61")
+gun_percentage = Dictionary[ExtResource("2_hxxk5"), int]({
+ExtResource("3_hxxk5"): 15,
+ExtResource("5_ukxrq"): 9,
+ExtResource("7_m0aj3"): 10,
+ExtResource("8_t37xw"): 5,
+ExtResource("9_w8mod"): 12,
+ExtResource("10_ifbby"): 8,
+ExtResource("11_chypu"): 15,
+ExtResource("12_gdvrc"): 7,
+ExtResource("13_gjlay"): 20,
+ExtResource("14_inlom"): 10,
+ExtResource("15_h2f7t"): 40,
+ExtResource("16_f11pr"): 20,
+ExtResource("17_duswf"): 35,
+ExtResource("18_f0fp7"): 23,
+ExtResource("19_i620j"): 20,
+ExtResource("20_ksbkx"): 10
+})
+blueprint_percentage = Dictionary[ExtResource("1_y73u1"), int]({
+ExtResource("2_v6cuv"): 10,
+ExtResource("3_ukxrq"): 10
+})
+metadata/_custom_type_script = "uid://dh536yib0ic73"

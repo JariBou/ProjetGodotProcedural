@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://un1rcmqrxi0y"
+path="res://.godot/imported/Boss 5.ogg-3f3698304836cedbd8061700b84e8550.oggvorbisstr"
+
+[deps]
+
+source_file="res://sounds/Musique/Boss 5.ogg"
+dest_files=["res://.godot/imported/Boss 5.ogg-3f3698304836cedbd8061700b84e8550.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

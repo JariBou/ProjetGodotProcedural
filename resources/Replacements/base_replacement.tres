@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="WallReplacementData" load_steps=5 format=3 uid="uid://ykrug1ujqwhf"]
+
+[ext_resource type="Script" uid="uid://ck6hhoiqfs3o0" path="res://resources/scripts/replacement_wall_data.gd" id="1_vb5cb"]
+[ext_resource type="Resource" uid="uid://delo13nbc53mh" path="res://resources/Replacements/ns_replacements.tres" id="2_2h86p"]
+[ext_resource type="Script" uid="uid://blayiq2thkpxl" path="res://resources/scripts/wall_replacement_data.gd" id="2_y0kue"]
+[ext_resource type="Resource" uid="uid://cjx57chgxweob" path="res://resources/Replacements/ew_replacements.tres" id="3_2h86p"]
+
+[resource]
+script = ExtResource("2_y0kue")
+dictionnary = Dictionary[int, ExtResource("1_vb5cb")]({
+1: ExtResource("2_2h86p"),
+2: ExtResource("3_2h86p"),
+4: ExtResource("2_2h86p"),
+8: ExtResource("3_2h86p")
+})
+metadata/_custom_type_script = "uid://blayiq2thkpxl"

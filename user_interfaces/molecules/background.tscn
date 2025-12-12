@@ -1,0 +1,20 @@
+[gd_scene load_steps=3 format=3 uid="uid://bm1n8gv0ouuto"]
+
+[ext_resource type="Texture2D" uid="uid://jmcum0hlsaba" path="res://user_interfaces/atoms/ui_tilemap.png" id="1_bhcdy"]
+[ext_resource type="Script" uid="uid://dfex4bo302ix" path="res://user_interfaces/atoms/scripts/background_tool.gd" id="1_ra2x0"]
+
+[node name="UiBackground" type="NinePatchRect"]
+clip_contents = true
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_bhcdy")
+region_rect = Rect2(96, 0, 48, 48)
+script = ExtResource("1_ra2x0")
+base_tex = ExtResource("1_bhcdy")
+step = 16
+step_scale = 3
+texture_background = 2
+pivot = 1

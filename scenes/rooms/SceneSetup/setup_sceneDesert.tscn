@@ -1,0 +1,30 @@
+[gd_scene load_steps=8 format=3 uid="uid://cgbluqpw246fk"]
+
+[ext_resource type="Script" uid="uid://4eq20em80d1w" path="res://scripts/camera_follow.gd" id="1_y1ssx"]
+[ext_resource type="PackedScene" uid="uid://bib07te5reau7" path="res://scenes/player.tscn" id="2_qllcs"]
+[ext_resource type="Resource" uid="uid://05e8gpnmxsul" path="res://resources/RoomData/Desert.tres" id="4_1n1uf"]
+[ext_resource type="Script" uid="uid://ddavl1suwc7wb" path="res://scripts/Levels/level_generator.gd" id="6_a0af3"]
+[ext_resource type="Resource" uid="uid://rjj62g7nbkqd" path="res://resources/RoomData/Mysthic.tres" id="7_vbh4p"]
+[ext_resource type="Script" uid="uid://dw2qmo66yy72j" path="res://resources/scripts/rooms_data.gd" id="8_ejjy7"]
+[ext_resource type="Resource" uid="uid://coebyqi5efatm" path="res://resources/RoomData/Forest.tres" id="9_0dyc3"]
+
+[node name="MainScene" type="Node2D"]
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(175, -145)
+zoom = Vector2(3.5, 3.5)
+script = ExtResource("1_y1ssx")
+
+[node name="Player" parent="." instance=ExtResource("2_qllcs")]
+position = Vector2(47, -63)
+
+[node name="LevelGenerator" type="Node" parent="."]
+script = ExtResource("6_a0af3")
+rooms_data = ExtResource("4_1n1uf")
+grid_size = 1000
+biome_room_datas = Dictionary[int, ExtResource("8_ejjy7")]({
+1: ExtResource("9_0dyc3"),
+2: ExtResource("7_vbh4p"),
+3: ExtResource("7_vbh4p")
+})
+metadata/_custom_type_script = "uid://ddavl1suwc7wb"

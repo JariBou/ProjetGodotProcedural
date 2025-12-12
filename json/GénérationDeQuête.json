@@ -1,0 +1,53 @@
+{
+	"name": [
+		"larves",
+		"mouches",
+		"lutins",
+		"morphs"
+	],
+	"origin": [
+		"#Début# Va tuer #nombre ennemi# #name#.",
+		"#Début# Va éliminer le #Rank# des #name#.",
+		"#Début# Va chercher #nombre objet# #objet#."
+	],
+	"nombre ennemi": [
+		"5",
+		"10",
+		"15",
+		"20",
+		"25",
+		"30",
+		"35"
+	],
+	"objet": [
+		"blueprints",
+		"crânes"
+	],
+	"nombre objet": [
+		"5",
+		"7",
+		"10",
+		"3"
+	],
+	"Rank": [
+		"Boss"
+	],
+	"Début": [
+		"Nous avons #Synonymes# pour toi.",
+		"La faction te charge d'#Synonymes#.",
+		"Pour te tester nous voulons que tu réalises #Synonymes#.",
+		"Nous notons ton engagement. Voici #Synonymes#.",
+		"Continues comme ça.",
+		"Nous sommes satisfaits de tes actions.",
+		"Tes actes sont juste. Voila #Synonymes#."
+	],
+	"Synonymes": [
+		"une mission",
+		"une quête",
+		"un objectif",
+		"un but",
+		"une charge",
+		"une tâche",
+		"un travail"
+	]
+}

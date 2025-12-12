@@ -1,0 +1,63 @@
+[gd_scene load_steps=5 format=3 uid="uid://cnkoufx4wm3nt"]
+
+[ext_resource type="Script" uid="uid://c2lo3c1nlh5uj" path="res://user_interfaces/atoms/scripts/player_box.gd" id="1_3s2hr"]
+[ext_resource type="PackedScene" uid="uid://65ps1nlmkna" path="res://user_interfaces/organisms/player_bar.tscn" id="1_gh6wj"]
+[ext_resource type="Texture2D" uid="uid://rnfrocw8omrp" path="res://user_interfaces/atoms/blue_bar.png" id="3_3s2hr"]
+[ext_resource type="PackedScene" uid="uid://l3oyttldbphc" path="res://user_interfaces/organisms/counter_slot.tscn" id="3_6tiug"]
+
+[node name="PlayerBox" type="Control" node_paths=PackedStringArray("player_health_bar", "player_armor_bar", "coin_slot")]
+custom_minimum_size = Vector2(256, 128)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+script = ExtResource("1_3s2hr")
+player_health_bar = NodePath("VBoxContainer/PlayerHealthBar")
+player_armor_bar = NodePath("VBoxContainer/PlayerArmorBar")
+coin_slot = NodePath("VBoxContainer/CoinSlot")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PlayerHealthBar" parent="VBoxContainer" instance=ExtResource("1_gh6wj")]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Text" parent="VBoxContainer/PlayerHealthBar" index="1"]
+label_settings = null
+style = 2
+
+[node name="PlayerArmorBar" parent="VBoxContainer" instance=ExtResource("1_gh6wj")]
+visible = false
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="ProgressBar" parent="VBoxContainer/PlayerArmorBar" index="0"]
+clip_contents = true
+texture_progress = ExtResource("3_3s2hr")
+metadata/_edit_use_anchors_ = true
+
+[node name="Text" parent="VBoxContainer/PlayerArmorBar" index="1"]
+label_settings = null
+title_label = null
+subtitle_label = null
+default_label = null
+button_label = null
+style = 0
+
+[node name="CoinSlot" parent="VBoxContainer" instance=ExtResource("3_6tiug")]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 1
+
+[editable path="VBoxContainer/PlayerHealthBar"]
+[editable path="VBoxContainer/PlayerArmorBar"]

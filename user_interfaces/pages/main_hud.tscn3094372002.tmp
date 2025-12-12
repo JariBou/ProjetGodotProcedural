@@ -1,0 +1,25 @@
+[gd_scene load_steps=6 format=3 uid="uid://deq6owbp8ic2g"]
+
+[ext_resource type="Script" uid="uid://kuqxvj310wfl" path="res://managers/ui_manager.gd" id="1_chqyx"]
+[ext_resource type="PackedScene" uid="uid://cnkoufx4wm3nt" path="res://user_interfaces/templates/player_box.tscn" id="2_5qwb0"]
+[ext_resource type="PackedScene" uid="uid://ccgyn05flwmm0" path="res://user_interfaces/templates/dialog_box.tscn" id="2_s1e8c"]
+[ext_resource type="PackedScene" uid="uid://by00udcmk1ia7" path="res://user_interfaces/templates/weapon_box.tscn" id="3_beaep"]
+[ext_resource type="PackedScene" uid="uid://4wmst14ju1q1" path="res://user_interfaces/templates/world_box.tscn" id="5_beaep"]
+
+[node name="MainHud" type="CanvasLayer"]
+script = ExtResource("1_chqyx")
+
+[node name="PlayerBox" parent="." instance=ExtResource("2_5qwb0")]
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_right = 512.0
+offset_bottom = 256.0
+grow_horizontal = 1
+grow_vertical = 1
+
+[node name="WeaponBox" parent="." instance=ExtResource("3_beaep")]
+
+[node name="DialogBox" parent="." instance=ExtResource("2_s1e8c")]
+
+[node name="WorldBox" parent="." instance=ExtResource("5_beaep")]

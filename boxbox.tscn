@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://cld4lmtxv1a1x"]
+
+[ext_resource type="Script" uid="uid://gua6j2mo1q4w" path="res://boxbox.gd" id="1_186ul"]
+
+[node name="Boxbox" type="Node"]
+script = ExtResource("1_186ul")

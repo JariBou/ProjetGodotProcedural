@@ -1,0 +1,22 @@
+[gd_scene load_steps=5 format=3 uid="uid://baym4qvgny4"]
+
+[ext_resource type="Texture2D" uid="uid://ev7jhsrbuk20" path="res://user_interfaces/atoms/progress_bar_tile_map.png" id="1_btnmc"]
+[ext_resource type="Script" uid="uid://dva0ogqgix1ly" path="res://user_interfaces/molecules/progress_bar_tool.gd" id="2_tqa3n"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tqa3n"]
+atlas = ExtResource("1_btnmc")
+region = Rect2(0, 0, 64, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bd27j"]
+atlas = ExtResource("1_btnmc")
+region = Rect2(0, 48, 64, 16)
+
+[node name="ProgressBar" type="TextureProgressBar"]
+offset_right = 286.0
+offset_bottom = 94.0
+rounded = true
+nine_patch_stretch = true
+texture_under = SubResource("AtlasTexture_tqa3n")
+texture_progress = SubResource("AtlasTexture_bd27j")
+script = ExtResource("2_tqa3n")
+rat = 0.0

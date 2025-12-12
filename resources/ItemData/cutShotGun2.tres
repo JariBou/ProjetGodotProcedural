@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemPref" load_steps=5 format=3 uid="uid://d0avqqk8eofkd"]
+
+[ext_resource type="PackedScene" uid="uid://iqgcu0mgfob8" path="res://scenes/prefb/Bullet/basic_shotgun_bullet.tscn" id="1_epl1r"]
+[ext_resource type="PackedScene" uid="uid://bp6ei604fumx7" path="res://scenes/prefb/gun_item_prefab.tscn" id="2_f6xsb"]
+[ext_resource type="Texture2D" uid="uid://db8oexjwxsybe" path="res://sprites/tiles/weapons_tiles/weapon_tile (17).png" id="3_epl1r"]
+[ext_resource type="Script" uid="uid://r3v3kmw8cexj" path="res://scripts/item_pref.gd" id="4_12573"]
+
+[resource]
+script = ExtResource("4_12573")
+itemName = "medium_pistol"
+itemTexture = ExtResource("3_epl1r")
+itemPrefab = ExtResource("2_f6xsb")
+gunCooldown = 1.8
+bulletPrefab = ExtResource("1_epl1r")
+metadata/_custom_type_script = "uid://r3v3kmw8cexj"

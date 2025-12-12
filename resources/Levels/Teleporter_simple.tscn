@@ -1,0 +1,23 @@
+[gd_scene load_steps=4 format=3 uid="uid://b8co7ttyfh5ha"]
+
+[ext_resource type="Script" uid="uid://d8rckq5y41cl" path="res://scripts/Levels/teleporter.gd" id="1_s27xn"]
+[ext_resource type="TileSet" uid="uid://c21svtqwbibbj" path="res://resources/tilesets/teleporter_quick_tilemap.tres" id="3_jvm8v"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ky7v5"]
+size = Vector2(16, 16)
+
+[node name="Teleporter_simple" type="Area2D"]
+script = ExtResource("1_s27xn")
+can_be_locked = false
+is_instant = true
+metadata/_custom_type_script = "uid://d8rckq5y41cl"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_ky7v5")
+
+[node name="DisabledSignLayer" type="TileMapLayer" parent="."]
+position = Vector2(8, 8)
+tile_map_data = PackedByteArray(0, 0, 255, 255, 255, 255, 0, 0, 13, 0, 2, 0, 0, 0)
+tile_set = ExtResource("3_jvm8v")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

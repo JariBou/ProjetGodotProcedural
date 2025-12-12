@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bg8kctk0d0h37"
+path="res://.godot/imported/biome vert 2.ogg-00d290a4a12b322e57455b1f1f86330d.oggvorbisstr"
+
+[deps]
+
+source_file="res://sounds/Musique/biome vert 2.ogg"
+dest_files=["res://.godot/imported/biome vert 2.ogg-00d290a4a12b322e57455b1f1f86330d.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

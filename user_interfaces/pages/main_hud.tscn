@@ -1,0 +1,68 @@
+[gd_scene load_steps=6 format=3 uid="uid://deq6owbp8ic2g"]
+
+[ext_resource type="Script" uid="uid://kuqxvj310wfl" path="res://managers/ui_manager.gd" id="1_chqyx"]
+[ext_resource type="PackedScene" uid="uid://cnkoufx4wm3nt" path="res://user_interfaces/templates/player_box.tscn" id="2_5qwb0"]
+[ext_resource type="PackedScene" uid="uid://ccgyn05flwmm0" path="res://user_interfaces/templates/dialog_box.tscn" id="2_s1e8c"]
+[ext_resource type="PackedScene" uid="uid://by00udcmk1ia7" path="res://user_interfaces/templates/weapon_box.tscn" id="3_beaep"]
+[ext_resource type="PackedScene" uid="uid://4wmst14ju1q1" path="res://user_interfaces/templates/world_box.tscn" id="5_beaep"]
+
+[node name="MainHud" type="CanvasLayer" node_paths=PackedStringArray("player_box", "dialog_box", "weapon_box")]
+script = ExtResource("1_chqyx")
+player_box = NodePath("PlayerBox")
+dialog_box = NodePath("DialogBox")
+weapon_box = NodePath("WeaponBox")
+
+[node name="PlayerBox" parent="." instance=ExtResource("2_5qwb0")]
+custom_minimum_size = Vector2(128, 64)
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_left = 48.0
+offset_top = 27.0
+offset_right = 176.0
+offset_bottom = 91.0
+grow_horizontal = 1
+grow_vertical = 1
+
+[node name="WeaponBox" parent="." instance=ExtResource("3_beaep")]
+modulate = Color(1, 1, 1, 0.5882353)
+custom_minimum_size = Vector2(512, 256)
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+offset_left = -512.0
+offset_top = -283.0
+offset_bottom = -26.999634
+grow_horizontal = 0
+grow_vertical = 0
+
+[node name="WorldBox" parent="." node_paths=PackedStringArray("quest_box") instance=ExtResource("5_beaep")]
+modulate = Color(1, 1, 1, 0.5882353)
+custom_minimum_size = Vector2(512, 512)
+anchors_preset = 1
+anchor_left = 1.0
+anchor_bottom = 0.0
+offset_left = -560.0
+offset_top = 27.0
+offset_right = -48.0
+offset_bottom = 553.0
+grow_horizontal = 0
+grow_vertical = 1
+quest_box = NodePath("VBoxContainer/QuestBox")
+
+[node name="VBoxContainer" parent="WorldBox" index="0"]
+offset_left = -516.0
+
+[node name="QuestBox" parent="WorldBox/VBoxContainer" index="1"]
+custom_minimum_size = Vector2(512, 256)
+size_flags_vertical = 1
+
+[node name="DialogBox" parent="." instance=ExtResource("2_s1e8c")]
+visible = false
+
+[editable path="WorldBox"]
+[editable path="WorldBox/VBoxContainer/QuestBox"]
+[editable path="WorldBox/VBoxContainer/QuestBox/VBoxContainer/QuestSlot"]
+[editable path="WorldBox/VBoxContainer/QuestBox/VBoxContainer/QuestSlot2"]
+[editable path="WorldBox/VBoxContainer/QuestBox/VBoxContainer/QuestSlot3"]
+[editable path="WorldBox/VBoxContainer/QuestBox/VBoxContainer/QuestSlot4"]

@@ -1,0 +1,27 @@
+[gd_scene load_steps=6 format=3 uid="uid://1332ne0sj4mq"]
+
+[ext_resource type="Script" uid="uid://dly0srehgp2vh" path="res://scripts/blueprint_interactible.gd" id="1_y6mf1"]
+[ext_resource type="Resource" uid="uid://bhcwd37eieaeb" path="res://resources/ItemData/Blueprint/default_blueprint.tres" id="2_hncv0"]
+[ext_resource type="Texture2D" uid="uid://cfvwef8heuurr" path="res://sprites/blueprint_placeholder.png" id="2_y6mf1"]
+[ext_resource type="Script" uid="uid://clc6vqjolmxnp" path="res://scripts/interactible.gd" id="3_b0mk4"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_1ccu2"]
+radius = 17.029387
+
+[node name="Item" type="Node2D"]
+script = ExtResource("1_y6mf1")
+blueprint_pref = ExtResource("2_hncv0")
+
+[node name="SpriteOfItem" type="Sprite2D" parent="."]
+position = Vector2(-2.9802322e-07, 0)
+scale = Vector2(0.09561753, 0.09876543)
+texture = ExtResource("2_y6mf1")
+
+[node name="Area2D" type="Area2D" parent="."]
+disable_mode = 1
+collision_layer = 32
+collision_mask = 0
+script = ExtResource("3_b0mk4")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+shape = SubResource("CircleShape2D_1ccu2")

@@ -1,0 +1,30 @@
+[gd_scene load_steps=4 format=3 uid="uid://daxv6j6h4j1pd"]
+
+[ext_resource type="Script" uid="uid://b73su8tlsaqn1" path="res://scripts/attack.gd" id="1_1ghcc"]
+[ext_resource type="Texture2D" uid="uid://du4s838qur5ja" path="res://sprites/tiles/interface_tiles/interface_tile (59).png" id="2_fvjdk"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ullwh"]
+radius = 14.0
+
+[node name="Bullet" type="Node2D"]
+script = ExtResource("1_1ghcc")
+damages = 15
+knockback_duration = 1.0
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+modulate = Color(0.5534273, 0, 0.13571781, 1)
+rotation = 1.5707964
+scale = Vector2(0.8379872, 1.7377274)
+texture = ExtResource("2_fvjdk")
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="."]
+rect = Rect2(-64, -64, 128, 128)
+
+[node name="RigidBody2D" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RigidBody2D"]
+scale = Vector2(-1.1602716, 0.50581944)
+shape = SubResource("CircleShape2D_ullwh")
+
+[connection signal="screen_exited" from="VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_exited"]
+[connection signal="body_entered" from="RigidBody2D" to="." method="_on_rigid_body_2d_body_entered"]

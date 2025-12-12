@@ -1,0 +1,43 @@
+{
+	"origin": [
+		"#Exclamation.capitalize# #Remerciement.capitalize# d'avoir #Verbes# #Synonymes#.",
+		"#Remerciement.capitalize# d'avoir #Verbes# #Synonymes#.",
+		"D'avoir #Verbes# #Synonymes#, #Remerciement#."
+	],
+	"Exclamation": [
+		"ah !",
+		"oh !",
+		"excellent !",
+		"félicitations !",
+		"ouf !",
+		"de retour !"
+	],
+	"Verbes": [
+		"complété",
+		"réussi",
+		"effectué",
+		"réalisé",
+		"accompli",
+		"achevé",
+		"fini"
+	],
+	"Synonymes": [
+		"la mission",
+		"la quête",
+		"l'objectif",
+		"le but",
+		"la charge",
+		"la tâche",
+		"le travail"
+	],
+	"Remerciement": [
+		"merci",
+		"je te remercie",
+		"au nom de la faction, merci",
+		"merci beaucoup",
+		"mille mercis",
+		"merci infiniment",
+		"c'est très aimable",
+		"c'est généreux"
+	]
+}

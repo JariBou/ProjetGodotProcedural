@@ -1,0 +1,47 @@
+[gd_resource type="Resource" script_class="RoomsData" load_steps=13 format=3 uid="uid://byjeeeo00dutd"]
+
+[ext_resource type="Script" uid="uid://8j3f0lri6mh" path="res://resources/scripts/room_data.gd" id="1_r4boi"]
+[ext_resource type="PackedScene" uid="uid://dnb8rxt8fhog3" path="res://scenes/rooms/Map-Timo/Room-Timo4V.tscn" id="2_xt2bd"]
+[ext_resource type="PackedScene" uid="uid://cxttsqar1ugvc" path="res://scenes/rooms/Map-Timo/Room-VerteTimo1.tscn" id="4_ogkd4"]
+[ext_resource type="Script" uid="uid://dw2qmo66yy72j" path="res://resources/scripts/rooms_data.gd" id="5_cgdy3"]
+[ext_resource type="PackedScene" uid="uid://bueh8pvg2gbxb" path="res://scenes/rooms/Map-Pierre/Salle3Pi.tscn" id="5_xt2bd"]
+[ext_resource type="PackedScene" uid="uid://cq7cgtp2l8b3w" path="res://scenes/rooms/Map-Timo/BossRooms/MiniBOSS-Room-Timo.tscn" id="6_ogkd4"]
+[ext_resource type="PackedScene" uid="uid://cxdbe1ihm6l1t" path="res://scenes/rooms/Map-Timo/Room-Timo2V.tscn" id="6_r4boi"]
+
+[sub_resource type="Resource" id="Resource_5h08l"]
+script = ExtResource("1_r4boi")
+prefab = ExtResource("2_xt2bd")
+openings = 5
+metadata/_custom_type_script = "uid://8j3f0lri6mh"
+
+[sub_resource type="Resource" id="Resource_xt2bd"]
+script = ExtResource("1_r4boi")
+prefab = ExtResource("4_ogkd4")
+openings = 5
+metadata/_custom_type_script = "uid://8j3f0lri6mh"
+
+[sub_resource type="Resource" id="Resource_cgdy3"]
+script = ExtResource("1_r4boi")
+prefab = ExtResource("5_xt2bd")
+openings = 15
+metadata/_custom_type_script = "uid://8j3f0lri6mh"
+
+[sub_resource type="Resource" id="Resource_wtsjf"]
+script = ExtResource("1_r4boi")
+prefab = ExtResource("6_r4boi")
+openings = 5
+metadata/_custom_type_script = "uid://8j3f0lri6mh"
+
+[sub_resource type="Resource" id="Resource_ogkd4"]
+script = ExtResource("1_r4boi")
+prefab = ExtResource("6_ogkd4")
+openings = 5
+metadata/_custom_type_script = "uid://8j3f0lri6mh"
+
+[resource]
+script = ExtResource("5_cgdy3")
+regular_rooms = Array[ExtResource("1_r4boi")]([SubResource("Resource_xt2bd"), SubResource("Resource_cgdy3")])
+start_rooms = Array[ExtResource("1_r4boi")]([SubResource("Resource_wtsjf")])
+boss_rooms = Array[ExtResource("1_r4boi")]([SubResource("Resource_5h08l")])
+teleporter_rooms = Array[ExtResource("1_r4boi")]([SubResource("Resource_ogkd4")])
+metadata/_custom_type_script = "uid://dw2qmo66yy72j"

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=3 format=3 uid="uid://4vfy0kvevbok"]
+
+[ext_resource type="Resource" uid="uid://c2inxehndlhx3" path="res://resources/ItemData/sniper.tres" id="1_812pi"]
+[ext_resource type="Script" uid="uid://n7l1rwvsgvh" path="res://scripts/enemy_data.gd" id="2_bre8t"]
+
+[resource]
+script = ExtResource("2_bre8t")
+typeOfEnemy = 3
+enemy_max_life_point = 5
+enemy_move_speed_mutiplier = 1.0
+enemy_size_multiplier = 1.0
+gun = ExtResource("1_812pi")
+metadata/_custom_type_script = "uid://n7l1rwvsgvh"

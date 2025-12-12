@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemPref" load_steps=5 format=3 uid="uid://b6tlw1vbt0dlh"]
+
+[ext_resource type="PackedScene" uid="uid://bp6ei604fumx7" path="res://scenes/prefb/gun_item_prefab.tscn" id="1_622ry"]
+[ext_resource type="PackedScene" uid="uid://dv2qontadopar" path="res://scenes/prefb/Bullet/default_bullet.tscn" id="1_fg6x2"]
+[ext_resource type="Script" uid="uid://r3v3kmw8cexj" path="res://scripts/item_pref.gd" id="1_hbukj"]
+[ext_resource type="Texture2D" uid="uid://b547f5wcm0kux" path="res://sprites/tiles/weapons_tiles/weapon_tile (4).png" id="2_622ry"]
+
+[resource]
+script = ExtResource("1_hbukj")
+itemName = "Basic "
+itemTexture = ExtResource("2_622ry")
+itemPrefab = ExtResource("1_622ry")
+gunCooldown = 1.0
+bulletPrefab = ExtResource("1_fg6x2")
+metadata/_custom_type_script = "uid://r3v3kmw8cexj"

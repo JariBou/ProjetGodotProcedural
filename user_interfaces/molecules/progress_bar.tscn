@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://baym4qvgny4"]
+
+[ext_resource type="Texture2D" uid="uid://dy3ehm3w4r3ib" path="res://user_interfaces/atoms/progress_bar_under.png" id="1_2ew15"]
+[ext_resource type="Texture2D" uid="uid://bhx7wptcvuw2t" path="res://user_interfaces/atoms/red_bar.png" id="2_sc2gh"]
+
+[node name="ProgressBar" type="TextureProgressBar"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+max_value = 10.0
+value = 5.0
+rounded = true
+nine_patch_stretch = true
+texture_under = ExtResource("1_2ew15")
+texture_progress = ExtResource("2_sc2gh")

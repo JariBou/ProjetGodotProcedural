@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="BlueprintPref" load_steps=3 format=3 uid="uid://bhcwd37eieaeb"]
+
+[ext_resource type="Texture2D" uid="uid://cfvwef8heuurr" path="res://sprites/blueprint_placeholder.png" id="1_wb82r"]
+[ext_resource type="Script" uid="uid://cyum8dx0gqo6g" path="res://scripts/blueprint_pref.gd" id="2_wb82r"]
+
+[resource]
+script = ExtResource("2_wb82r")
+blueprintName = "GedaGedi"
+blueprintTexture = ExtResource("1_wb82r")
+blueprint_value_needed = 3
+metadata/_custom_type_script = "uid://r3v3kmw8cexj"

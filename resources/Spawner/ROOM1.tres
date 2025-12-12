@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="SpawnData" load_steps=3 format=3 uid="uid://1wocw18jijm7"]
+
+[ext_resource type="Script" uid="uid://r3mt5mmcua4n" path="res://scripts/spawn_data.gd" id="1_v3bit"]
+[ext_resource type="Script" uid="uid://bn2twmgmxmq5" path="res://scripts/EnemySpawnInfo.gd" id="2_0vtto"]
+
+[resource]
+script = ExtResource("1_v3bit")
+metadata/_custom_type_script = "uid://r3mt5mmcua4n"

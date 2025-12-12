@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemPref" load_steps=5 format=3 uid="uid://7k0xtwb3ud5x"]
+
+[ext_resource type="PackedScene" uid="uid://daxv6j6h4j1pd" path="res://scenes/prefb/Bullet/lvl2_sniper_bullet.tscn" id="1_gxw0v"]
+[ext_resource type="PackedScene" uid="uid://bp6ei604fumx7" path="res://scenes/prefb/gun_item_prefab.tscn" id="2_2nr36"]
+[ext_resource type="Texture2D" uid="uid://dawgy0yf8odyk" path="res://sprites/tiles/weapons_tiles/weapon_tile (14).png" id="3_gxw0v"]
+[ext_resource type="Script" uid="uid://r3v3kmw8cexj" path="res://scripts/item_pref.gd" id="4_bk4de"]
+
+[resource]
+script = ExtResource("4_bk4de")
+itemName = "Sniper"
+itemTexture = ExtResource("3_gxw0v")
+itemPrefab = ExtResource("2_2nr36")
+itemType = 1
+gunCooldown = 0.8
+bulletPrefab = ExtResource("1_gxw0v")
+metadata/_custom_type_script = "uid://r3v3kmw8cexj"

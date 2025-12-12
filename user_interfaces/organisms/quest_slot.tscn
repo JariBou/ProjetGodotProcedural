@@ -1,0 +1,67 @@
+[gd_scene load_steps=5 format=3 uid="uid://cfurkrjcc2dnt"]
+
+[ext_resource type="Script" uid="uid://c7q8xs8f7ej6m" path="res://user_interfaces/atoms/scripts/quest_slot.gd" id="1_clxs8"]
+[ext_resource type="Texture2D" uid="uid://byihhqqiylft4" path="res://sprites/tiles/interface_tiles/interface_tile (60).png" id="1_mgjxy"]
+[ext_resource type="PackedScene" uid="uid://4lru1avfbun6" path="res://user_interfaces/molecules/text.tscn" id="2_pj7oh"]
+[ext_resource type="Texture2D" uid="uid://0cvob5xdmrx8" path="res://sprites/tiles/interface_tiles/interface_tile (55).png" id="4_pj7oh"]
+
+[node name="QuestSlot" type="Control" node_paths=PackedStringArray("quest_icon", "quest_label", "goal_icon", "goal_label")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+script = ExtResource("1_clxs8")
+quest_icon = NodePath("HBoxContainer/QuestIcon")
+quest_label = NodePath("HBoxContainer/QuestText")
+goal_icon = NodePath("HBoxContainer/GoalIcon")
+goal_label = NodePath("HBoxContainer/GoalText")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 2
+
+[node name="QuestIcon" type="TextureRect" parent="HBoxContainer"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("1_mgjxy")
+expand_mode = 5
+stretch_mode = 4
+
+[node name="QuestText" parent="HBoxContainer" instance=ExtResource("2_pj7oh")]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaB
+"
+label_settings = null
+horizontal_alignment = 3
+vertical_alignment = 3
+autowrap_mode = 0
+style = 2
+
+[node name="GoalIcon" type="TextureRect" parent="HBoxContainer"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("4_pj7oh")
+expand_mode = 5
+stretch_mode = 4
+
+[node name="GoalText" parent="HBoxContainer" instance=ExtResource("2_pj7oh")]
+layout_mode = 2
+label_settings = null
+horizontal_alignment = 2
+vertical_alignment = 3
+autowrap_mode = 0
+style = 2

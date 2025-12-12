@@ -1,0 +1,41 @@
+[gd_scene load_steps=4 format=3 uid="uid://4wmst14ju1q1"]
+
+[ext_resource type="Script" uid="uid://5w23rbfoh856" path="res://user_interfaces/templates/world_box.gd" id="1_naiwc"]
+[ext_resource type="PackedScene" uid="uid://cdc1r31ocucy4" path="res://user_interfaces/templates/mini_map.tscn" id="2_haa8d"]
+[ext_resource type="PackedScene" uid="uid://c22tygl35dm5y" path="res://user_interfaces/templates/quest_box.tscn" id="3_elxpa"]
+
+[node name="WorldBox" type="Control" node_paths=PackedStringArray("mini_map_box")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+script = ExtResource("1_naiwc")
+mini_map_box = NodePath("VBoxContainer/AspectRatioContainer/MiniMap")
+
+[node name="VBoxContainer" type="VFlowContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+reverse_fill = true
+
+[node name="AspectRatioContainer" type="AspectRatioContainer" parent="VBoxContainer"]
+visible = false
+layout_mode = 2
+size_flags_vertical = 0
+alignment_horizontal = 2
+alignment_vertical = 0
+
+[node name="MiniMap" parent="VBoxContainer/AspectRatioContainer" instance=ExtResource("2_haa8d")]
+layout_mode = 2
+
+[node name="QuestBox" parent="VBoxContainer" instance=ExtResource("3_elxpa")]
+custom_minimum_size = Vector2(256, 256)
+layout_mode = 2
+size_flags_vertical = 2

@@ -1,0 +1,68 @@
+[gd_scene load_steps=14 format=3 uid="uid://boa2xull6rupw"]
+
+[ext_resource type="Script" uid="uid://4eq20em80d1w" path="res://scripts/camera_follow.gd" id="1_bvcxv"]
+[ext_resource type="PackedScene" uid="uid://bib07te5reau7" path="res://scenes/player.tscn" id="2_m6m2d"]
+[ext_resource type="PackedScene" uid="uid://b7bciclekyblg" path="res://resources/Levels/Teleporter_scene.tscn" id="4_jg31l"]
+[ext_resource type="PackedScene" uid="uid://dp3rbtncf7q6k" path="res://scenes/rooms/Hub final/Hub final 01.tscn" id="4_pk7wt"]
+[ext_resource type="PackedScene" uid="uid://c1ulhphdi7lqp" path="res://scenes/rooms/SceneSetup/setup_sceneMystic.tscn" id="6_djafa"]
+[ext_resource type="PackedScene" uid="uid://cgbluqpw246fk" path="res://scenes/rooms/SceneSetup/setup_sceneDesert.tscn" id="7_80qk8"]
+[ext_resource type="PackedScene" uid="uid://dppsc7vgm22ng" path="res://scenes/rooms/SceneSetup/setup_sceneForest.tscn" id="8_gtxc3"]
+[ext_resource type="Texture2D" uid="uid://b05sq5d5ukqij" path="res://sprites/heart.png" id="9_80qk8"]
+[ext_resource type="Script" uid="uid://clc6vqjolmxnp" path="res://scripts/interactible.gd" id="10_gtxc3"]
+[ext_resource type="PackedScene" uid="uid://c442afnxtb8lf" path="res://scenes/prefb/chest_pickup.tscn" id="11_80qk8"]
+[ext_resource type="Script" uid="uid://c4k0imjpnvceo" path="res://scripts/npc.gd" id="11_m348v"]
+[ext_resource type="PackedScene" uid="uid://2i7imvprbpwm" path="res://scenes/test_scene.tscn" id="12_gtxc3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rgvj3"]
+
+[node name="MainScene" type="Node2D"]
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(175, -145)
+zoom = Vector2(2.25, 2.25)
+script = ExtResource("1_bvcxv")
+
+[node name="Player" parent="." instance=ExtResource("2_m6m2d")]
+position = Vector2(139, 110)
+
+[node name="HubFinal01" parent="." instance=ExtResource("4_pk7wt")]
+position = Vector2(4, 3)
+
+[node name="Teleporter_scene2" parent="." instance=ExtResource("4_jg31l")]
+position = Vector2(388, -132)
+target_scene = ExtResource("6_djafa")
+auto_fade_in = false
+
+[node name="Teleporter_scene3" parent="." instance=ExtResource("4_jg31l")]
+position = Vector2(517, -133)
+target_scene = ExtResource("7_80qk8")
+auto_fade_in = false
+
+[node name="Teleporter_scene" parent="." instance=ExtResource("4_jg31l")]
+position = Vector2(260, -131)
+target_scene = ExtResource("8_gtxc3")
+auto_fade_in = false
+
+[node name="NPC" type="Sprite2D" parent="."]
+position = Vector2(26, 145)
+texture = ExtResource("9_80qk8")
+script = ExtResource("11_m348v")
+metadata/_custom_type_script = "uid://c4k0imjpnvceo"
+
+[node name="Interactible" type="Area2D" parent="NPC"]
+disable_mode = 1
+collision_layer = 32
+collision_mask = 0
+script = ExtResource("10_gtxc3")
+metadata/_custom_type_script = "uid://clc6vqjolmxnp"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="NPC/Interactible"]
+shape = SubResource("RectangleShape2D_rgvj3")
+
+[node name="Chest_Interactable" parent="." instance=ExtResource("11_80qk8")]
+position = Vector2(181, 6)
+
+[node name="Teleporter_scene4" parent="." instance=ExtResource("4_jg31l")]
+position = Vector2(236, 126)
+target_scene = ExtResource("12_gtxc3")
+auto_fade_in = false

@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://c32qd0bry4k8m"]
+
+[ext_resource type="Script" uid="uid://3jcbex8vn3vh" path="res://scripts/sound_manager.gd" id="1_gbdfy"]
+[ext_resource type="AudioStream" uid="uid://cud68x5e4oggs" path="res://sounds/Musique/Hub.ogg" id="1_s6peo"]
+
+[node name="SoundManager" type="AudioStreamPlayer"]
+stream = ExtResource("1_s6peo")
+autoplay = true
+parameters/looping = true
+script = ExtResource("1_gbdfy")

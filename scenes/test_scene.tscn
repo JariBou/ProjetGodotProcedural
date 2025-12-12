@@ -1,0 +1,151 @@
+[gd_scene load_steps=40 format=3 uid="uid://2i7imvprbpwm"]
+
+[ext_resource type="Resource" uid="uid://c2inxehndlhx3" path="res://resources/ItemData/sniper.tres" id="5_h3xc6"]
+[ext_resource type="Script" uid="uid://ddavl1suwc7wb" path="res://scripts/Levels/level_generator.gd" id="5_wtsjf"]
+[ext_resource type="Script" uid="uid://8j3f0lri6mh" path="res://resources/scripts/room_data.gd" id="6_nks25"]
+[ext_resource type="Script" uid="uid://4eq20em80d1w" path="res://scripts/camera_follow.gd" id="6_ntc4i"]
+[ext_resource type="Script" uid="uid://dw2qmo66yy72j" path="res://resources/scripts/rooms_data.gd" id="7_h3xc6"]
+[ext_resource type="PackedScene" uid="uid://cqqwuuda5rnob" path="res://scenes/rooms/Map-Jade/boss vert 1.tscn" id="7_kub5s"]
+[ext_resource type="Resource" uid="uid://coebyqi5efatm" path="res://resources/RoomData/Forest.tres" id="7_rnaij"]
+[ext_resource type="PackedScene" uid="uid://bib07te5reau7" path="res://scenes/player.tscn" id="7_u0xbq"]
+[ext_resource type="PackedScene" uid="uid://c442afnxtb8lf" path="res://scenes/prefb/chest_pickup.tscn" id="7_wtsjf"]
+[ext_resource type="PackedScene" uid="uid://d2rvpi8yxr2d" path="res://scenes/rooms/Map-Jade/boss vert 2.tscn" id="8_afgys"]
+[ext_resource type="Resource" uid="uid://rjj62g7nbkqd" path="res://resources/RoomData/Mysthic.tres" id="8_rnaij"]
+[ext_resource type="Resource" uid="uid://05e8gpnmxsul" path="res://resources/RoomData/Desert.tres" id="9_gthg3"]
+[ext_resource type="PackedScene" uid="uid://6yfrucl2sihm" path="res://scenes/rooms/Map-Timo/Room-VerteTimo2.tscn" id="9_sstcd"]
+[ext_resource type="PackedScene" uid="uid://cxttsqar1ugvc" path="res://scenes/rooms/Map-Timo/Room-VerteTimo1.tscn" id="10_2oq4n"]
+[ext_resource type="PackedScene" uid="uid://deq6owbp8ic2g" path="res://user_interfaces/pages/main_hud.tscn" id="10_6qxox"]
+[ext_resource type="PackedScene" uid="uid://1332ne0sj4mq" path="res://scenes/prefb/blueprint_prefab.tscn" id="10_s36qc"]
+[ext_resource type="PackedScene" uid="uid://b10jqy0q533ux" path="res://scenes/rooms/Map-Pierre/Salle2Pi.tscn" id="11_bnteq"]
+[ext_resource type="PackedScene" uid="uid://bueh8pvg2gbxb" path="res://scenes/rooms/Map-Pierre/Salle3Pi.tscn" id="12_oimyc"]
+[ext_resource type="PackedScene" uid="uid://cb3mgersh4lcu" path="res://scenes/rooms/Map-Pierre/Salle4Pi.tscn" id="13_5csvr"]
+[ext_resource type="PackedScene" uid="uid://bwxrr51qj7wpa" path="res://scenes/rooms/Map-Pierre/Salle5Pi.tscn" id="14_fftn7"]
+[ext_resource type="PackedScene" uid="uid://330q4in0bbol" path="res://scenes/rooms/Map-Pierre/Salle6Pi.tscn" id="15_68ann"]
+[ext_resource type="PackedScene" uid="uid://bk8prep2hjjvf" path="res://scenes/rooms/Map-Jade/Map Checkpoint sorti boss 1 vert.tscn" id="17_lljex"]
+[ext_resource type="PackedScene" uid="uid://gufxnjixxnoc" path="res://scenes/rooms/Map-Jade/Map checkpoint sorti boss 2 verte.tscn" id="18_phh8q"]
+[ext_resource type="PackedScene" uid="uid://cxjd0m0b5mxqy" path="res://scenes/rooms/Map-Jade/Map checkpoint sorti boss 3 verte.tscn" id="19_j5sap"]
+
+[sub_resource type="Resource" id="Resource_d10ym"]
+script = ExtResource("6_nks25")
+prefab = ExtResource("7_kub5s")
+openings = 14
+metadata/_custom_type_script = "uid://8j3f0lri6mh"
+
+[sub_resource type="Resource" id="Resource_4b8v5"]
+script = ExtResource("6_nks25")
+prefab = ExtResource("8_afgys")
+openings = 5
+metadata/_custom_type_script = "uid://8j3f0lri6mh"
+
+[sub_resource type="Resource" id="Resource_jhu37"]
+script = ExtResource("6_nks25")
+prefab = ExtResource("9_sstcd")
+openings = 5
+metadata/_custom_type_script = "uid://8j3f0lri6mh"
+
+[sub_resource type="Resource" id="Resource_ncre2"]
+script = ExtResource("6_nks25")
+prefab = ExtResource("10_2oq4n")
+openings = 5
+metadata/_custom_type_script = "uid://8j3f0lri6mh"
+
+[sub_resource type="Resource" id="Resource_uuwr4"]
+script = ExtResource("6_nks25")
+prefab = ExtResource("11_bnteq")
+openings = 15
+metadata/_custom_type_script = "uid://8j3f0lri6mh"
+
+[sub_resource type="Resource" id="Resource_b2m8y"]
+script = ExtResource("6_nks25")
+prefab = ExtResource("12_oimyc")
+openings = 15
+metadata/_custom_type_script = "uid://8j3f0lri6mh"
+
+[sub_resource type="Resource" id="Resource_4trth"]
+script = ExtResource("6_nks25")
+prefab = ExtResource("13_5csvr")
+openings = 15
+metadata/_custom_type_script = "uid://8j3f0lri6mh"
+
+[sub_resource type="Resource" id="Resource_nasue"]
+script = ExtResource("6_nks25")
+prefab = ExtResource("14_fftn7")
+openings = 15
+metadata/_custom_type_script = "uid://8j3f0lri6mh"
+
+[sub_resource type="Resource" id="Resource_kwq1u"]
+script = ExtResource("6_nks25")
+prefab = ExtResource("15_68ann")
+openings = 15
+metadata/_custom_type_script = "uid://8j3f0lri6mh"
+
+[sub_resource type="Resource" id="Resource_lur6b"]
+script = ExtResource("6_nks25")
+prefab = ExtResource("10_2oq4n")
+openings = 5
+metadata/_custom_type_script = "uid://8j3f0lri6mh"
+
+[sub_resource type="Resource" id="Resource_w7xlj"]
+script = ExtResource("6_nks25")
+prefab = ExtResource("12_oimyc")
+openings = 15
+metadata/_custom_type_script = "uid://8j3f0lri6mh"
+
+[sub_resource type="Resource" id="Resource_v3tfs"]
+script = ExtResource("6_nks25")
+prefab = ExtResource("17_lljex")
+openings = 5
+metadata/_custom_type_script = "uid://8j3f0lri6mh"
+
+[sub_resource type="Resource" id="Resource_mbgcv"]
+script = ExtResource("6_nks25")
+prefab = ExtResource("18_phh8q")
+openings = 9
+metadata/_custom_type_script = "uid://8j3f0lri6mh"
+
+[sub_resource type="Resource" id="Resource_jjmuq"]
+script = ExtResource("6_nks25")
+prefab = ExtResource("19_j5sap")
+openings = 10
+metadata/_custom_type_script = "uid://8j3f0lri6mh"
+
+[sub_resource type="Resource" id="Resource_kqlge"]
+script = ExtResource("7_h3xc6")
+regular_rooms = Array[ExtResource("6_nks25")]([SubResource("Resource_jhu37"), SubResource("Resource_ncre2"), SubResource("Resource_uuwr4"), SubResource("Resource_b2m8y"), SubResource("Resource_4trth"), SubResource("Resource_nasue"), SubResource("Resource_kwq1u")])
+start_rooms = Array[ExtResource("6_nks25")]([SubResource("Resource_lur6b"), SubResource("Resource_w7xlj")])
+boss_rooms = Array[ExtResource("6_nks25")]([SubResource("Resource_d10ym"), SubResource("Resource_4b8v5")])
+teleporter_rooms = Array[ExtResource("6_nks25")]([SubResource("Resource_v3tfs"), SubResource("Resource_mbgcv"), SubResource("Resource_jjmuq")])
+metadata/_custom_type_script = "uid://dw2qmo66yy72j"
+
+[node name="MainScene" type="Node2D"]
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(175, -145)
+zoom = Vector2(3.5, 3.5)
+script = ExtResource("6_ntc4i")
+
+[node name="Player" parent="." instance=ExtResource("7_u0xbq")]
+position = Vector2(47, -63)
+
+[node name="Chest_Interactable" parent="." instance=ExtResource("7_wtsjf")]
+position = Vector2(156, -22)
+item_pref = ExtResource("5_h3xc6")
+
+[node name="LevelGenerator" type="Node" parent="."]
+script = ExtResource("5_wtsjf")
+room_range = Vector2i(3, 3)
+secondary_paths_range = Vector2i(3, 5)
+secondary_paths_attempts = 0
+rooms_data = SubResource("Resource_kqlge")
+grid_size = 3000
+biome_room_datas = Dictionary[int, ExtResource("7_h3xc6")]({
+1: ExtResource("7_rnaij"),
+2: ExtResource("9_gthg3"),
+3: ExtResource("8_rnaij")
+})
+metadata/_custom_type_script = "uid://ddavl1suwc7wb"
+
+[node name="Item" parent="." instance=ExtResource("10_s36qc")]
+position = Vector2(83, 7)
+
+[node name="MainHud" parent="." instance=ExtResource("10_6qxox")]
